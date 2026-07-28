@@ -1,6 +1,10 @@
 {
   "snake": [
     [
+      5,
+      8
+    ],
+    [
       4,
       8
     ],
@@ -27,10 +31,6 @@
     [
       3,
       3
-    ],
-    [
-      3,
-      2
     ]
   ],
   "food": [
@@ -41,5 +41,5 @@
   "score": 50,
   "status": "active",
   "lastPlayer": "senapati484",
-  "totalMoves": 34
+  "totalMoves": 35
 }
